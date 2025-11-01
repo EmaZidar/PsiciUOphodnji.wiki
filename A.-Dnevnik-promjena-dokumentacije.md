@@ -3,6 +3,7 @@
 |  0.1 | Napravljen predložak  |Nina Zamberlin| 24.10.2025. |
 |  0.2 | Dodani funkcijski zahtjevi |Nina Zamberlin, Lana Šapić, Luka Zadro| 24.10.2025.|
 |  0.3 | Usklađivanje imena funkcijskih zahtjeva s imenima obrazaca uporabe |Ema Zidar, Lana Šapić| 1.11.2025.|
+|  0.4 | dodani dionici, analiza zahtjeva |Ema Zidar| 1.11.2025.|
 
 
 
