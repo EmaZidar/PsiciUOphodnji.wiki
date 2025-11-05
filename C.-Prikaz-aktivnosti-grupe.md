@@ -12,8 +12,8 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 - Organizacija tima i raspodjela uloga  
   - LOŠE: nejasna raspodjela zadataka  
   - BOLJE: definirani voditelji modula i odgovornosti  
-- Postavljanje GitHub repozitorija i osnovnih branch-eva  
-  - #1 [GitHub inicijalizacija](https://github.com/PROGI-PawPal/PawPal/issues/1)  
+- Postavljanje GitHub repozitorija i osnovnih informacija o samome projektu (README, LICENSE, ČLANOVI) 
+
 
 **Donesene odluke i zaduženja:**  
 - Ema Zidar – koordinacija tima  
@@ -27,7 +27,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 **Prisustvovali:** svi članovi tima  
 **Teme sastanka:**  
 - Razrada funkcionalnih zahtjeva  
-  - #2 [Dokumentacija zahtjeva]  
+  - [Dokumentacija zahtjeva]  
 
 **Donesene odluke i zaduženja:**  
 - Ema – front page izrada 
