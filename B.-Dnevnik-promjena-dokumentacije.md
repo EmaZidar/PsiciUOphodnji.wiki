@@ -11,3 +11,4 @@
 |  0.9 | napisan detaljnije opis projekta i home page te popis sastanaka |Ema Zidar| 5.11.2025.|
 |  1.0 | dodana arhitektura |Ema Zidar| 5.11.2025.|
 |  1.1 | dodan plan aktivnosti i tablica rada |Ema Zidar| 5.11.2025.|
+|  1.2 | napisane tehnologije za implementaciju aplikacije |Ema Zidar| 5.11.2025.|
