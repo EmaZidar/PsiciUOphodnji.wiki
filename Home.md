@@ -1,17 +1,26 @@
-Welcome to the PsiciUOphodnji wiki!
-PsiciUOphodnji – Weekly Summary
-Tjedan: 2. tjedan (17.10.2025.)
+### Programsko inženjerstvo ak.god 2024./2025  
+## Sveučilište u Zagrebu  
+#  Fakultet elektrotehnike i računarstva  
 
-Ovaj tjedan:
+Projekt – PawPal  
+Tim: <TG02.4>  
+PawPal  
+Nastavnik: Vlado Sruk  
 
-README je napravljen i organiziran s osnovnim informacijama o projektu, instalaciji, korištenju i poveznicama.
+Članovi tima:  
+Ema Zidar – voditeljica tima, frontend & dizajn  
+Jakov Ramljak – frontend & dizajn  
+Nina Zamberlin – baza podataka & dizajn  
+Lana Šapić – baza podataka & backend  
+Luka Zadro – backend developer  
+Leonard Zadro – backend & autorizacija (OAuth 2.0)  
+Viktor Wilder – frontend developer  
 
-Code of Conduct je prilagođen, s naglaskom na inkluzivnost, profesionalnost, prihvatljivo i neprihvatljivo ponašanje te postupke prijave problema.
+Poveznica za GitHub projekta:  
+https://github.com/PROGI-PawPal/PawPal  
 
-Contributing Guide (Contributing.md) je izrađen s detaljnom tablicom timskih uloga, odgovornosti i prostora za precizan doprinos svakog člana.
+Upute za korištenje:  
+Aplikaciji PawPal može se pristupiti preko web preglednika. Za sve funkcionalnosti potrebno je prijaviti se. Nakon prijave možete dodavati i pregledavati objave o ljubimcima. Bez prijave moguće je pregledavati objave kao posjetitelj.  
 
-Podjela poslova i odgovornosti definirana: frontend, backend, baza podataka, dizajn, voditelj tima i autorizacija.
-
-Struktura wiki i roadmap projekta postavljena za dokumentiranje napretka, uputa i planova.
-
-Napravljen Discord kanal za komunikaciju tima i koordinaciju zadataka.
+Izvorni kod aplikacije:  
+Kod aplikacije podijeljen je na backend i frontend dijelove. Backend se nalazi u folderu "backend", frontend u folderu "frontend".  
