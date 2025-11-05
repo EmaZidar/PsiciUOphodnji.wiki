@@ -62,7 +62,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 ---
 
 ### Sastanak 5
-**Datum:** 8. studenog 2024.  
+**Datum:** 8. studenog 2025.  
 **Prisustvovali:** svi članovi tima  
 **Teme sastanka:**  
 - Postavljanje frontenda pomoću React-a
