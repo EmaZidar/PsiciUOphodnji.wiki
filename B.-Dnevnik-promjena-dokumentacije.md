@@ -13,3 +13,4 @@
 |  1.1 | dodan plan aktivnosti i tablica rada |Ema Zidar| 5.11.2025.|
 |  1.2 | napisane tehnologije za implementaciju aplikacije |Ema Zidar| 5.11.2025.|
 |1.3|izbacen token iz tablica i slika baze podataka|Nina Zamberlin|5.11.2025.|
+|  1.4 | promijenjeni nefunkcionalni zahtjevi, podjela na kategorije, uređeni funkcionalni zahtjevi, promjena razine prioriteta |Ema Zidar| 5.11.2025.|
