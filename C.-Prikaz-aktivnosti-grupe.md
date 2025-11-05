@@ -27,7 +27,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 **Prisustvovali:** svi članovi tima  
 **Teme sastanka:**  
 - Razrada funkcionalnih zahtjeva  
-  - [Dokumentacija zahtjeva]  
+  - Dokumentacija zahtjeva
 
 **Donesene odluke i zaduženja:**  
 - Ema – front page izrada 
@@ -42,10 +42,10 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 **Teme sastanka:**  
 - Pregled napretka backend razvoja  
 - Integracija baze podataka i backend API-ja  
-- Diskusija o autentikaciji i OAuth 2.0 (#5)  
+- Diskusija o autentikaciji i OAuth 2.0   
 
 **Donesene odluke i zaduženja:**  
-- Leonard – implementacija OAuth 2.0  
+- Leonard – implementacija OAuth 2.0 nakon dorade front page-a s Reactom 
 - Ema - dokumentacija
 ---
 
@@ -65,7 +65,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 **Datum:** 8. studenog 2024.  
 **Prisustvovali:** svi članovi tima  
 **Teme sastanka:**  
-- Postavljanje aplikacije na React 
+- Postavljanje frontenda pomoću React-a
 - Pregled dokumentacije
 
 **Donesene odluke i zaduženja:**  
@@ -83,9 +83,9 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Dijagrami obrazaca uporabe                              | 1.11.2025 | E. Zidar, J. Ramljak, N. Zamberlin | Odrađeno     |
 | Nabrajanje funkcijskih zahtjeva                        | 28.10.2025 | Cijeli tim                        | Odrađeno     |
 | Planiranje dizajna                                     | 17.10.2025 | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
-| Sekvencijski dijagrami                                 | 6.11.2025  | L. Šapić, L. Zadro, L. Zadro    | Odrađano     |
+| Sekvencijski dijagrami                                 | 6.11.2025  | L. Šapić, L. Zadro, L. Zadro    | Odrađeno     |
 | Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | –            |
-| Izrada početne stranice                                | 29.10.2025  | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađano |
+| Izrada početne stranice                                | 29.10.2025  | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
 | Spajanje s bazom podataka                              |  | N. Zamberlin, L. Šapić           | –            |
 | Implementacija interaktivne karte s pinovima          |   | Backend podtim (L. Šapić, L. Zadro) | –          |
 | Dizajn i razvoj registracije korisnika                |   | Backend podtim (L. Zadro, L. Zadro) | –          |
@@ -109,27 +109,27 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 
 | Aktivnosti                                             | E. Zidar | J. Ramljak | N. Zamberlin | L. Šapić | L. Zadro | L. Zadro | V. Wilder |
 |--------------------------------------------------------|----------|------------|--------------|----------|----------|----------|-----------|
-| Upravljanje projektom                                  | 5        | 0          | 0            | 0        | 0        | 0        | 0         |
+| Upravljanje projektom                                  | 8        | 0          | 0            | 0        | 0        | 0        | 0         |
 | Opis projektnog zadatka                                | 2        | 2          | 2            | 2        | 2        | 2        | 2         |
 | Funkcionalni zahtjevi                                  | 2        | 1          | 2            | 2        | 2        | 2        | 1         |
-| Dijagram obrazaca                                      | 3        | 3          | 4            | –        | –        | –        | 1         |
-| Sekvencijski dijagrami                                 | –        | –          | –            | 2        | 1        | 1        | –         |
+| Dijagram obrazaca                                      | 2        | -          | -            | 8        | –        | –        | -         |
+| Sekvencijski dijagrami                                 | –        | –          | –            | -       | 1        | 1        | –         |
 | Opis ostalih zahtjeva                                   | –        | –          | 2            | –        | –        | –        | –         |
-| Arhitektura i dizajn sustava                            | 3        | 3          | 1            | 2        | 1        | 1        | 1         |
+| Arhitektura i dizajn sustava                            | 3        | -          | -            | -        | -       | -        | -         |
 | Baza podataka                                          | –        | –          | 3            | 3        | –        | –        | –         |
 | Dijagram razreda                                       | –        | –          | 1            | –        | 1        | –        | –         |
 | Dijagram stanja                                        | –        | –          | –            | 1        | 1        | 1        | 1         |
 | Dijagram aktivnosti                                    | –        | –          | –            | 1        | –        | –        | –         |
 | Dijagram komponenti                                    | –        | –          | –            | 1        | –        | –        | –         |
-| Korištene tehnologije i alati                          | 5        | 3          | 3            | 5        | 2        | 2        | 2         |
-| Ispitivanje programskog rješenja                        | 2        | 2          | 1            | 2        | 2        | 2        | 1         |
+| Korištene tehnologije i alati                           | -          | -            | -       | –        | –        | -         | -        |
+| Ispitivanje programskog rješenja                       | -          | -            | -       | –        | –        | -         | -        |
 | Dijagram razmještaja                                   | –        | –          | –            | 1        | 1        | 1        | –         |
 | Upute za puštanje u pogon                               | –        | –          | –            | 1        | 1        | 1        | –         |
-| Dnevnik sastajanja                                     | 1        | 1          | 1            | 1        | 1        | 1        | 1         |
+| Dnevnik sastajanja                                       | -          | -            | -       | –        | –        | -         | -        |
 | Zaključak i budući rad                                  | –        | –          | –            | –        | –        | –        | –         |
 | Popis literature                                       | 1        | –          | 1            | –        | –        | 1        | –         |
-| Izrada aplikacije                                      | 5        | 5          | 2            | 3        | 3        | 3        | 2         |
+| Izrada aplikacije                                        | -          | -            | -       | –        | –        | -         | -        |
 | Izrada baze podataka                                   | –        | –          | 4            | 4        | –        | –        | –         |
 | Spajanje s bazom podataka                               | –        | –          | 2            | 2        | –        | –        | –         |
-| Dokumentiranje plana projekta i uključenosti           | 1        | 1          | 1            | 1        | 1        | 1        | 1         |
-| Dokumentacija specifikacije obrazaca uporabe           | 1        | 1          | 1            | 1        | 1        | 1        | 1         |
+| Dokumentiranje plana projekta i uključenosti           | -          | -            | -       | –        | –        | -         | -        |
+| Dokumentacija specifikacije obrazaca uporabe           | -          | -            | -       | –        | –        | -         | -        |
