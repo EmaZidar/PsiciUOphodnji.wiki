@@ -15,3 +15,4 @@
 |1.3|izbacen token iz tablica i slika baze podataka|Nina Zamberlin|5.11.2025.|
 |  1.4 | promijenjeni nefunkcionalni zahtjevi, podjela na kategorije, uređeni funkcionalni zahtjevi, promjena razine prioriteta |Ema Zidar| 5.11.2025.|
 |  1.5 | dovrseni opisi obrazaca uporabe, dodani F024-026 | Lana Šapić | 6.11.2025.|
+|  1.6 | dodan F-003 za main page | Lana Šapić i Nina Zamberlin | 12.11.2025.|
