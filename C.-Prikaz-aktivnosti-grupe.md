@@ -68,9 +68,17 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 - Postavljanje frontenda pomoću React-a
 - Pregled dokumentacije
 
+
+### Sastanak 6
+**Datum:** 14. studenog 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**  
+- odbijanje jedne funkcionalnosti
+- izvedba druge u kratkom period
+- druga funkcionalnost pregled profila
+
 **Donesene odluke i zaduženja:**  
-- Ema & Jakov & Viktor - Postavljanje Reacta 
-- Nina - dorada baze podataka za postanje na github
+- žrtvovali deployment jer inače ne bi stigli imat dvije funkcionalnosti
 
 ---
 
