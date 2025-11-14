@@ -20,7 +20,7 @@ Viktor Wilder – frontend developer
 https://github.com/EmaZidar/PsiciUOphodnji
 
 ## Upute za korištenje:  
-Aplikaciji PawPal može se pristupiti preko web preglednika. Za sve funkcionalnosti potrebno je prijaviti se. Nakon prijave možete dodavati i pregledavati objave o ljubimcima. Bez prijave moguće je pregledavati objave kao posjetitelj.  
+Aplikaciji PawPal može se pristupiti preko web preglednika. Za sve funkcionalnosti potrebno je prijaviti se. Nakon prijave možete dodavati i pregledavati objave o ljubimcima.
 
 ## Izvorni kod aplikacije:  
 Kod aplikacije bit će podijeljen na backend folder i na folder frontend, prema trenutnom planu.
