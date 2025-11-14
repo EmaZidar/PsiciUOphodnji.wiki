@@ -18,4 +18,4 @@
 |  1.6 | dodan F-003 za main page | Lana Šapić i Nina Zamberlin | 13.11.2025.|
 |  1.7 | dodan dijagram razreda | Viktor Wilder i Lana Šapić | 13.11.2025.|
 |1.8|dodani opisi za sekvencijske dijagrame|Nina Zamberlin|14.11.2025.|
-|1.9|dodan izvanredni sastanak |Ema Zidar|14.11.2025.|
+|1.9|dodan izvanredni sastanak i  uredeni nefunkcionalni zahtjevi |Ema Zidar|14.11.2025.|
