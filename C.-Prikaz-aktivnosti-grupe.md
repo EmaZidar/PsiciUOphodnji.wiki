@@ -92,9 +92,9 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Nabrajanje funkcijskih zahtjeva                        | 28.10.2025 | Cijeli tim                        | Odrađeno     |
 | Planiranje dizajna                                     | 17.10.2025 | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
 | Sekvencijski dijagrami                                 | 6.11.2025  | L. Šapić, L. Zadro, L. Zadro    | Odrađeno     |
-| Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | –            |
+| Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | -           |
 | Izrada početne stranice                                | 29.10.2025  | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
-| Spajanje s bazom podataka                              |  | N. Zamberlin, L. Šapić           | –            |
+| Spajanje s bazom podataka                              |  | N. Zamberlin, L. Šapić           | Odradeno            |
 | Implementacija interaktivne karte s pinovima          |   | Backend podtim (L. Šapić, L. Zadro) | –          |
 | Dizajn i razvoj registracije korisnika                |   | Backend podtim (L. Zadro, L. Zadro) | –          |
 | Kreiranje sustava za objave i tagove                  |  | Backend podtim (L. Šapić, L. Zadro) | –          |
