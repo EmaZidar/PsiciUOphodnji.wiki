@@ -21,3 +21,4 @@
 |1.9|dodan izvanredni sastanak i  uredeni nefunkcionalni zahtjevi |Ema Zidar|14.11.2025.|
 |2.0| stranica za vlasnika |Lana Šapić|20.12.2025.|
 |2.1| stranica za admina|Lana Šapić|22.12.2025.|
+|2.2| dodan dijagram stanja |Jakov Ramljak|12.1.2026.|
