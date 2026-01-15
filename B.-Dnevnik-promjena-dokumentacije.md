@@ -22,3 +22,4 @@
 |2.0| stranica za vlasnika |Lana Šapić|20.12.2025.|
 |2.1| stranica za admina|Lana Šapić|22.12.2025.|
 |2.2| dodan dijagram stanja |Jakov Ramljak|12.1.2026.|
+|2.3| dodan dijagram aktivnosti|Jakov Ramljak|15.1.2026.|
