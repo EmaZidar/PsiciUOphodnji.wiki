@@ -19,7 +19,6 @@
 |  1.7 | dodan dijagram razreda | Viktor Wilder i Lana Šapić | 13.11.2025.|
 |1.8|dodani opisi za sekvencijske dijagrame|Nina Zamberlin|14.11.2025.|
 |1.9|dodan izvanredni sastanak i  uredeni nefunkcionalni zahtjevi |Ema Zidar|14.11.2025.|
-|2.0| stranica za vlasnika |Lana Šapić|20.12.2025.|
-|2.1| stranica za admina|Lana Šapić|22.12.2025.|
-|2.2| dodan dijagram stanja |Jakov Ramljak|12.1.2026.|
-|2.3| dodan dijagram aktivnosti|Jakov Ramljak|15.1.2026.|
+
+|2.0| dodan dijagram stanja |Jakov Ramljak|12.1.2026.|
+|2.1| dodan dijagram aktivnosti|Jakov Ramljak|15.1.2026.|
