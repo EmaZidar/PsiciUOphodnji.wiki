@@ -83,7 +83,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 ---
 
 
-# Plan rada do 7.11.2025.
+# Plan rada
 
 | Zadatak                                                | Rok         | Zaduženi                          | Status       |
 |--------------------------------------------------------|------------|-----------------------------------|--------------|
@@ -113,7 +113,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 
 ---
 
-# Tablica aktivnosti do 7.11.2025.
+# Tablica aktivnosti
 |Članovi                                         | E. Zidar | J. Ramljak | N. Zamberlin | L. Šapić | L. Zadro | L. Zadro | V. Wilder |
 |------------------------------------------------------|----------|------------|--------------|----------|----------|----------|-----------|
 | Upravljanje projektom                                | 8        | 0          | 0            | 0        | 0        | 0        | 0         |
