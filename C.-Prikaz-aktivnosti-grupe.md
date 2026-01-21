@@ -68,6 +68,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 - Postavljanje frontenda pomoću React-a
 - Pregled dokumentacije
 
+---
 
 ### Sastanak 6
 **Datum:** 14. studenog 2025.  
@@ -78,7 +79,81 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 - druga funkcionalnost pregled profila
 
 **Donesene odluke i zaduženja:**  
-- žrtvovali deployment jer inače ne bi stigli imat dvije funkcionalnosti
+- Žrtvovali deployment jer inače ne bi stigli imat dvije funkcionalnosti
+
+---
+
+### Sastanak 7
+**Datum:** 12. prosinca 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**  
+- Pregled dosadašnjeg napretka  
+- Planiranje funkcionalnosti profila korisnika(što je za vlasnika, a što za šetača)
+
+**Donesene odluke i zaduženja:**  
+- Ema & Jakov – UI profila  
+- Nina – Backend za profile vlasnika i šetača
+
+---
+
+### Sastanak 8
+**Datum:** 5. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**  
+- Funkcionalnost stvaranja šetnje  
+- Pisanje dokumentacije - dijagrami stanja i aktivnosti
+
+**Donesene odluke i zaduženja:**  
+- Backend endpointi za šetnje  
+- Luka & Leonard – Backend logika   
+- Jakov - Izrada dijagrami stanja i aktivnosti
+
+---
+
+### Sastanak 9
+**Datum:** 10. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**  
+- Stvaranje i upravljanje rezervacijama  
+- Povezivanje korisnika, šetnji i termina  
+
+**Donesene odluke i zaduženja:**  
+- Implementacija osnovnog flowa rezervacije  
+- Nina – Tablica rezervacija  
+- Viktor – Frontend prikaz termina
+
+---
+
+### Sastanak 10
+**Datum:** 15. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**  
+- Chat funkcionalnost
+- Spremanje i dohvat slika u drugu bazu(Microsoft Azure
+- Pisanje dokumentacije, dijagrami komponenata i razmještaja
+
+**Donesene odluke i zaduženja:**  
+- Luka - Backend spremanja slika
+- Leonard – Backend chat-a
+- Nina – Baza slika(Microsft Azure)
+- Ema – UI chat-a  
+- Viktor - Ispititvanje
+- Jakov - Dokumentacija
+
+---
+
+### Sastanak 11
+**Datum:** 18. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**  
+- Plaćanje i kalendar  
+- Procjena realnog opsega projekta  
+
+**Donesene odluke i zaduženja:**  
+- Plaćanje lažna funkcionalnost  
+- Lana – Plaćanje  
+- Jakov – Frontend kalendar ako ostane vremena
+- Viktor - Ispititvanje i dokumentacija
 
 ---
 
@@ -92,17 +167,21 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Nabrajanje funkcijskih zahtjeva                        | 28.10.2025 | Cijeli tim                        | Odrađeno     |
 | Planiranje dizajna                                     | 17.10.2025 | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
 | Sekvencijski dijagrami                                 | 6.11.2025  | L. Šapić, L. Zadro, L. Zadro    | Odrađeno     |
-| Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | -           |
+| Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | Odradeno            |
 | Izrada početne stranice                                | 29.10.2025  | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
-| Spajanje s bazom podataka                              |  | N. Zamberlin, L. Šapić           | Odradeno            |
-| Implementacija interaktivne karte s pinovima          |   | Backend podtim (L. Šapić, L. Zadro) | –          |
-| Dizajn i razvoj registracije korisnika                |   | Backend podtim (L. Zadro, L. Zadro) | –          |
-| Kreiranje sustava za objave i tagove                  |  | Backend podtim (L. Šapić, L. Zadro) | –          |
-| Moderatorski sustav                                    |  | Backend podtim (L. Zadro, L. Zadro) | –          |
-| Testiranje alfa verzije aplikacije                     |  | Cijeli tim                        | –            |
-| Implementacija osnovnih funkcionalnosti alfa verzije  | | Cijeli tim                        | –            |
-| Implementacija sustava za pretragu objava po tagovima |  | Backend podtim (L. Šapić, L. Zadro) | –          |
-| Implementacija dodatnih funkcionalnosti               |   | Frontend & Backend podtimovi      | –            |
+| Spajanje s bazom podataka                              | 5.11.2025 | N. Zamberlin, L. Šapić           | Odradeno            |
+| Dizajn i razvoj registracije korisnika                |  21.12.2025 | Backend podtim (L. Zadro, L. Zadro) | Odradeno            |
+| Moderatorski sustav                                    | 13.1.2026 | Backend podtim (L. Zadro, L. Zadro) | Odradeno            |
+| Testiranje alfa verzije aplikacije                     | 14.1.2026 | Cijeli tim                        | Odradeno            |
+| Implementacija osnovnih funkcionalnosti alfa verzije  | 14.1.2026| Cijeli tim                        | Odradeno            |
+| Implementacija sustava za pretragu objava po tagovima | 9.1.2026 | Backend podtim (L. Šapić, L. Zadro) | Odradeno            |
+| Implementacija sustava notifikacija                  | 17.1.2026 | Frontend & Backend podtimovi      | Odrađeno |
+| Arhitektura sustava - dijagrami                    | 15.1.2026  | Jakov Ramljak    | Odrađeno     |
+| Implementacija chat funkcionalnosti                 | 18.1.2026 | L. Zadro, E. Zidar           | Odrađeno |
+| Uređivanje i ažuriranje profila korisnika           | 9.1.2026  | Frontend podtim (E. Zidar, J. Ramljak) | Odrađeno |
+| Implementacija mock sustava plaćanja                | 20.1.2026 | Nina Zamberlin                       | Odrađeno |
+| Implementacija baze za spremanje slika              | 21.1.2026 | Luka Zadro                 | Odrađeno |
+| Arhitektura komponenata - dijagrami                  | 22.1.2026  | Jakov Ramljak    | Odrađeno     |
 | Testiranje finalne verzije aplikacije                 |   | Cijeli tim                        | –            |
 | Provjera finalne verzije projekta                     |  | Cijeli tim                        | –            |
 
