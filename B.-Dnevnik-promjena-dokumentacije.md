@@ -21,3 +21,5 @@
 |1.9|dodan izvanredni sastanak i  uredeni nefunkcionalni zahtjevi |Ema Zidar|14.11.2025.|
 |2.0| dodan dijagram stanja |Jakov Ramljak|12.1.2026.|
 |2.1| dodan dijagram aktivnosti|Jakov Ramljak|15.1.2026.|
+|2.2| popravljen dijagram stanja i aktivnosti |Jakov Ramljak|18.1.2026.|
+|2.3| dodan dijagram razmještaja|Jakov Ramljak|21.1.2026.|
