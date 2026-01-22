@@ -199,14 +199,14 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Opis projektnog zadatka                              | 2        | 2          | 2            | 2        | 2        | 2        | 2         |
 | Funkcionalni zahtjevi                                | 2        | 1          | 2            | 2        | 2        | 2        | 1         |
 | Dijagram obrazaca                                    | 2        | 0          | 0            | 8        | 0        | 0        | 0         |
-| Sekvencijski dijagrami                               | 0        | 1          | 0            | 0        | 3        | 3        | 0         |
+| Sekvencijski dijagrami                               | 0        | 1          | 0            | 0        | 3        | 3        | 1         |
 | Opis ostalih zahtjeva                                | 2        | 0          | 2            | 0        | 0        | 0        | 0         |
 | Arhitektura i dizajn sustava                         | 3        | 0          | 0            | 1        | 0        | 0        | 1         |
 | Baza podataka                                        | 0        | 1          | 3            | 3        | 0        | 1        | 0         |
-| Dijagram razreda                                     | 0        | 3          | 2            | 0        | 1        | 0        | 0         |
+| Dijagram razreda                                     | 0        | 3          | 2            | 0        | 1        | 0        | 1         |
 | Dijagram stanja                                      | 0        | 4          | 0            | 0        | 1        | 1        | 1         |
 | Dijagram aktivnosti                                  | 0        | 4          | 0            | 0        | 1        | 0        | 0         |
-| Dijagram komponenti                                  | 0        | 3          | 0            | 0        | 1        | 0        | 0         |
+| Dijagram komponenti                                  | 0        | 3          | 0            | 0        | 1        | 0        | 1         |
 | Korištene tehnologije i alati                        | 1        | 0          | 0            | 0        | 0        | 2        | 3         |
 | Ispitivanje programskog rješenja                     | 0        | 1          | 0            | 1        | 1        | 0        | 10        |
 | Dijagram razmještaja                                 | 0        | 4          | 0            | 0        | 1        | 1        | 0         |
