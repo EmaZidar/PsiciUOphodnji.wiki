@@ -25,4 +25,6 @@
 |5.1| dodan dijagram razmještaja|Jakov Ramljak|21.1.2026.|
 |C.1| Dodani sastanci drugog ciklusa |Jakov Ramljak|22.1.2026.|
 |C.2| Tablica aktivnosti |Jakov Ramljak|22.1.2026.|
+|5.2| dodan dijagram komponenti |Jakov Ramljak|22.1.2026.|
+
 
