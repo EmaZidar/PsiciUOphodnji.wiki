@@ -193,29 +193,29 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 ---
 
 # Tablica aktivnosti
-|Članovi                                         | E. Zidar | J. Ramljak | N. Zamberlin | L. Šapić | Leonard Zadro | Luka Zadro | V. Wilder |
+|Članovi                                          | E. Zidar | J. Ramljak | N. Zamberlin | L. Šapić | Leonard Zadro | Luka Zadro | V. Wilder |
 |------------------------------------------------------|----------|------------|--------------|----------|----------|----------|-----------|
 | Upravljanje projektom                                | 8        | 0          | 0            | 0        | 0        | 0        | 0         |
 | Opis projektnog zadatka                              | 2        | 2          | 2            | 2        | 2        | 2        | 2         |
 | Funkcionalni zahtjevi                                | 2        | 1          | 2            | 2        | 2        | 2        | 1         |
-| Dijagram obrazaca                                    | 2        | -          | -            | 8        | -        | -        | -         |
-| Sekvencijski dijagrami                               | -        | 1          | -            | -        | 1        | 1        | -         |
-| Opis ostalih zahtjeva                                | -        | -          | 2            | -        | -        | -        | -         |
-| Arhitektura i dizajn sustava                         | 3        | -          | -            | -        | -        | -        | -         |
-| Baza podataka                                        | -        | 1          | 3            | 3        | -        | -        | -         |
-| Dijagram razreda                                     | -        | 3          | 1            | -        | 1        | -        | -         |
-| Dijagram stanja                                      | -        | 2          | -            | 1        | 1        | 1        | 1         |
-| Dijagram aktivnosti                                  | -        | 2          | -            | 1        | -        | -        | -         |
-| Dijagram komponenti                                  | -        | 1          | -            | 1        | -        | -        | -         |
-| Korištene tehnologije i alati                        | 1        | -          | -            | -        | -        | 2        | 1         |
-| Ispitivanje programskog rješenja                     | -        | -          | -            | -        | 1        | -        | 10         |
-| Dijagram razmještaja                                 | -        | 2          | -            | 1        | 1        | 1        | -         |
-| Upute za puštanje u pogon                            | -        | 2          | -            | 1        | 1        | 1        | -         |
-| Dnevnik sastajanja                                   | -        | 1          | -            | -        | -        | -        | -         |
-| Zaključak i budući rad                                | -        | 1          | -            | -        | -        | -        | -         |
-| Popis literature                                     | 1        | -          | 1            | -        | -        | 1        | -         |
-| Izrada aplikacije                                     | 44        | 16         | 42         | 45        | 54        | 58        | 15         |
-| Izrada baze podataka                                 | -        | -          | 4            | 4        | -        | -        | -         |
-| Spajanje s bazom podataka                             | -        | -          | -            | -        | 2        | 2        | -         |
-| Dokumentiranje plana projekta i uključenosti        | 5        | 4          | 1            | 1        | 1        | 1        | 1         |
-| Dokumentacija specifikacije obrazaca uporabe        | 2        | 1          | -            | 1        | -        | -        | -         |
+| Dijagram obrazaca                                    | 2        | 0          | 0            | 8        | 0        | 0        | 0         |
+| Sekvencijski dijagrami                               | 0        | 1          | 0            | 0        | 3        | 3        | 0         |
+| Opis ostalih zahtjeva                                | 2        | 0          | 2            | 0        | 0        | 0        | 0         |
+| Arhitektura i dizajn sustava                         | 3        | 0          | 0            | 1        | 0        | 0        | 1         |
+| Baza podataka                                        | 0        | 1          | 3            | 3        | 0        | 1        | 0         |
+| Dijagram razreda                                     | 0        | 2          | 2            | 0        | 1        | 0        | 0         |
+| Dijagram stanja                                      | 0        | 2          | 0            | 0        | 1        | 1        | 1         |
+| Dijagram aktivnosti                                  | 0        | 3          | 0            | 0        | 1        | 0        | 0         |
+| Dijagram komponenti                                  | 0        | 1          | 0            | 0        | 1        | 0        | 0         |
+| Korištene tehnologije i alati                        | 1        | 0          | 0            | 0        | 0        | 2        | 3         |
+| Ispitivanje programskog rješenja                     | 0        | 1          | 0            | 1        | 1        | 0        | 10        |
+| Dijagram razmještaja                                 | 0        | 3          | 0            | 0        | 1        | 1        | 0         |
+| Upute za puštanje u pogon                            | 0        | 5          | 0            | 1        | 5        | 5        | 0         |
+| Dnevnik sastajanja                                   | 0        | 1          | 0            | 0        | 0        | 0        | 0         |
+| Zaključak i budući rad                               | 0        | 1          | 0            | 0        | 0        | 0        | 0         |
+| Popis literature                                     | 1        | 0          | 1            | 0        | 0        | 1        | 0         |
+| Izrada aplikacije                                    | 50       | 20         | 42           | 45       | 54       | 58       | 20        |
+| Izrada baze podataka                                 | 0        | 0          | 10           | 10       | 0        | 0        | 0         |
+| Spajanje s bazom podataka                            | 0        | 0          | 0            | 0        | 1        | 5        | 0         |
+| Dokumentiranje plana projekta i uključenosti         | 5        | 4          | 1            | 1        | 1        | 1        | 1         |
+| Dokumentacija specifikacije obrazaca uporabe         | 2        | 1          | 0            | 1        | 0        | 0        | 0         |
