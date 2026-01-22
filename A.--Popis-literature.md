@@ -9,3 +9,6 @@ Engineering, Rutgers University, http://www.ece.rutgers.edu/˜marsic/
 books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
+7. MDN dokumentacija, https://developer.mozilla.org/en-US/docs/Web
+8. Online web tutorials, https://www.w3schools.com/
+8. React dokumentacija, https://react.dev/reference/react
