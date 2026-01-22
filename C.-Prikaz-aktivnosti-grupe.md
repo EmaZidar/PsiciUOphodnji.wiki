@@ -193,7 +193,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 ---
 
 # Tablica aktivnosti
-|Članovi                                         | E. Zidar | J. Ramljak | N. Zamberlin | L. Šapić | L. Zadro | L. Zadro | V. Wilder |
+|Članovi                                         | E. Zidar | J. Ramljak | N. Zamberlin | L. Šapić | Leonard Zadro | Luka Zadro | V. Wilder |
 |------------------------------------------------------|----------|------------|--------------|----------|----------|----------|-----------|
 | Upravljanje projektom                                | 8        | 0          | 0            | 0        | 0        | 0        | 0         |
 | Opis projektnog zadatka                              | 2        | 2          | 2            | 2        | 2        | 2        | 2         |
