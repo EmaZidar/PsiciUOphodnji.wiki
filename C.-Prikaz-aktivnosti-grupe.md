@@ -203,16 +203,16 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Opis ostalih zahtjeva                                | 2        | 0          | 2            | 0        | 0        | 0        | 0         |
 | Arhitektura i dizajn sustava                         | 3        | 0          | 0            | 1        | 0        | 0        | 1         |
 | Baza podataka                                        | 0        | 1          | 3            | 3        | 0        | 1        | 0         |
-| Dijagram razreda                                     | 0        | 2          | 2            | 0        | 1        | 0        | 0         |
-| Dijagram stanja                                      | 0        | 2          | 0            | 0        | 1        | 1        | 1         |
-| Dijagram aktivnosti                                  | 0        | 3          | 0            | 0        | 1        | 0        | 0         |
-| Dijagram komponenti                                  | 0        | 1          | 0            | 0        | 1        | 0        | 0         |
+| Dijagram razreda                                     | 0        | 3          | 2            | 0        | 1        | 0        | 0         |
+| Dijagram stanja                                      | 0        | 4          | 0            | 0        | 1        | 1        | 1         |
+| Dijagram aktivnosti                                  | 0        | 4          | 0            | 0        | 1        | 0        | 0         |
+| Dijagram komponenti                                  | 0        | 3          | 0            | 0        | 1        | 0        | 0         |
 | Korištene tehnologije i alati                        | 1        | 0          | 0            | 0        | 0        | 2        | 3         |
 | Ispitivanje programskog rješenja                     | 0        | 1          | 0            | 1        | 1        | 0        | 10        |
-| Dijagram razmještaja                                 | 0        | 3          | 0            | 0        | 1        | 1        | 0         |
+| Dijagram razmještaja                                 | 0        | 4          | 0            | 0        | 1        | 1        | 0         |
 | Upute za puštanje u pogon                            | 0        | 5          | 0            | 1        | 5        | 5        | 0         |
 | Dnevnik sastajanja                                   | 0        | 1          | 0            | 0        | 0        | 0        | 0         |
-| Zaključak i budući rad                               | 0        | 1          | 0            | 0        | 0        | 0        | 0         |
+| Zaključak i budući rad                               | 0        | 3          | 0            | 0        | 0        | 0        | 0         |
 | Popis literature                                     | 1        | 0          | 1            | 0        | 0        | 1        | 0         |
 | Izrada aplikacije                                    | 50       | 20         | 42           | 45       | 54       | 58       | 20        |
 | Izrada baze podataka                                 | 0        | 0          | 10           | 10       | 0        | 0        | 0         |
