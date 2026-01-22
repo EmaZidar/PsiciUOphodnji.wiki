@@ -167,14 +167,14 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Nabrajanje funkcijskih zahtjeva                        | 28.10.2025 | Cijeli tim                        | Odrađeno     |
 | Planiranje dizajna                                     | 17.10.2025 | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
 | Sekvencijski dijagrami                                 | 6.11.2025  | L. Šapić, L. Zadro, L. Zadro    | Odrađeno     |
-| Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | Odradeno            |
+| Priprema za prezentiranje napretka                    | 6.11.2025 | Cijeli tim                        | Odrađeno |
 | Izrada početne stranice                                | 29.10.2025  | Frontend podtim (E. Zidar, J. Ramljak, V. Wilder) | Odrađeno |
-| Spajanje s bazom podataka                              | 5.11.2025 | N. Zamberlin, L. Šapić           | Odradeno            |
-| Dizajn i razvoj registracije korisnika                |  21.12.2025 | Backend podtim (L. Zadro, L. Zadro) | Odradeno            |
-| Moderatorski sustav                                    | 13.1.2026 | Backend podtim (L. Zadro, L. Zadro) | Odradeno            |
-| Testiranje alfa verzije aplikacije                     | 14.1.2026 | Cijeli tim                        | Odradeno            |
-| Implementacija osnovnih funkcionalnosti alfa verzije  | 14.1.2026| Cijeli tim                        | Odradeno            |
-| Implementacija sustava za pretragu objava po tagovima | 9.1.2026 | Backend podtim (L. Šapić, L. Zadro) | Odradeno            |
+| Spajanje s bazom podataka                              | 5.11.2025 | N. Zamberlin, L. Šapić           | Odrađeno |
+| Dizajn i razvoj registracije korisnika                |  21.12.2025 | Backend podtim (L. Zadro, L. Zadro) | Odrađeno |
+| Moderatorski sustav                                    | 13.1.2026 | Backend podtim (L. Zadro, L. Zadro) | Odrađeno |
+| Testiranje alfa verzije aplikacije                     | 14.1.2026 | Cijeli tim                        | Odrađeno |
+| Implementacija osnovnih funkcionalnosti alfa verzije  | 14.1.2026| Cijeli tim                        | Odrađeno |
+| Implementacija sustava za pretragu objava po tagovima | 9.1.2026 | Backend podtim (L. Šapić, L. Zadro) | Odrađeno |
 | Implementacija sustava notifikacija                  | 17.1.2026 | Frontend & Backend podtimovi      | Odrađeno |
 | Arhitektura sustava - dijagrami                    | 15.1.2026  | Jakov Ramljak    | Odrađeno     |
 | Implementacija chat funkcionalnosti                 | 18.1.2026 | L. Zadro, E. Zidar           | Odrađeno |
