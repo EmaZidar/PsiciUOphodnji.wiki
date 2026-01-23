@@ -185,7 +185,6 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Implementacija pretraživanja šetnji po lokaciji                 |  23.1.2026 |Frontend & Backend podtimovi                 | Odrađeno            |
 | Postavaljanje slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
 | Implementacija naprednih mogućnosti kalendara                 |   | Frontend & Backend podtimovi                     | –            |
-| Implementacija uploadanja slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
 | Testiranje finalne verzije aplikacije                 |  23.1.2026 | Cijeli tim                        | Odrađeno           |
 | Provjera finalne verzije projekta                     | 23.1.2026 | Cijeli tim                        | Odrađeno            |
 
