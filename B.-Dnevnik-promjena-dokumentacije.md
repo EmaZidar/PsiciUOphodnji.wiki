@@ -27,5 +27,7 @@
 |C.2| Tablica aktivnosti |Jakov Ramljak|22.1.2026.|
 |5.2| dodan dijagram komponenti |Jakov Ramljak|22.1.2026.|
 |8.1| dodane upute za korištenje |Jakov Ramljak|22.1.2026.|
+|6.1| dodano ispitivanje programskog rješenja |Viktor Wilder|23.1.2026.|
+
 
 
