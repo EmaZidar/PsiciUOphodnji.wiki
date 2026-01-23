@@ -183,7 +183,6 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Implementacija baze za spremanje slika              | 21.1.2026 | Luka Zadro                 | Odrađeno |
 | Arhitektura komponenata - dijagrami                  | 22.1.2026  | Jakov Ramljak    | Odrađeno     |
 | Implementacija pretraživanja šetnji po lokaciji                 |  23.1.2026 |Frontend & Backend podtimovi                 | Odrađeno            |
-| Implementacija uploadanja slika u chat                 |        | Frontend & Backend podtimovi                     | -            |
 | Postavaljanje slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
 | Implementacija naprednih mogućnosti kalendara                 |   | Frontend & Backend podtimovi                     | –            |
 | Implementacija uploadanja slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
@@ -219,7 +218,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Dnevnik sastajanja                                   | 0        | 1          | 0            | 0        | 0        | 0        | 0         |
 | Zaključak i budući rad                               | 0        | 3          | 0            | 0        | 0        | 0        | 0         |
 | Popis literature                                     | 1        | 0          | 1            | 0        | 0        | 1        | 0         |
-| Izrada aplikacije                                    | 50       | 20         | 50           | 55       | 55       | 60       | 20        |
+| Izrada aplikacije                                    | 60       | 30         | 60           | 65       | 65       | 70       | 30        |
 | Izrada baze podataka                                 | 0        | 0          | 10           | 10       | 0        | 0        | 0         |
 | Spajanje s bazom podataka                            | 0        | 0          | 0            | 0        | 1        | 5        | 0         |
 | Dokumentiranje plana projekta i uključenosti         | 5        | 4          | 1            | 1        | 1        | 1        | 1         |
