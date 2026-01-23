@@ -13,3 +13,7 @@ books/SE
 8. Online web tutorials, https://www.w3schools.com/
 8. React dokumentacija, https://react.dev/reference/react
 9. Bro Code React Course, https://www.youtube.com/watch?v=CgkZ7MvWUAA&t=13411s
+10. Jest testovi, https://jestjs.io/docs/getting-started
+11. Jest testovi, https://www.geeksforgeeks.org/javascript/testing-with-jest/
+12. Jest testovi, https://www.testim.io/blog/jest-testing-a-helpful-introductory-tutorial/
+
