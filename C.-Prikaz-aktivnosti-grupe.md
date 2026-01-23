@@ -182,10 +182,13 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Implementacija sustava plaćanja                     | 23.1.2026 | Frontend & Backend podtimovi           | Odrađeno |
 | Implementacija baze za spremanje slika              | 21.1.2026 | Luka Zadro                 | Odrađeno |
 | Arhitektura komponenata - dijagrami                  | 22.1.2026  | Jakov Ramljak    | Odrađeno     |
-| Implementacija pretraživanja šetnji po lokaciji                 |   |Frontend & Backend podtimovi                 | –            |
+| Implementacija pretraživanja šetnji po lokaciji                 |   |Frontend & Backend podtimovi                 | Odrađeno            |
+| Implementacija uploadanja slika u chat                 | 23.1.2026  | Frontend & Backend podtimovi                     | -            |
+| Postavaljanje slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
+| Implementacija kalendara                 |   | Frontend & Backend podtimovi                     | –            |
 | Implementacija uploadanja slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
-| Testiranje finalne verzije aplikacije                 |   | Cijeli tim                        | –            |
-| Provjera finalne verzije projekta                     |  | Cijeli tim                        | –            |
+| Testiranje finalne verzije aplikacije                 |  23.1.2026. | Cijeli tim                        | Odrađeno           |
+| Provjera finalne verzije projekta                     | 23.1.2026 | Cijeli tim                        | Odrađeno            |
 
 **Napomena:**  
 - Frontend podtim: E. Zidar, J. Ramljak, V. Wilder  
