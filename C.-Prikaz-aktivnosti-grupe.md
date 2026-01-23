@@ -179,9 +179,11 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Arhitektura sustava - dijagrami                    | 15.1.2026  | Jakov Ramljak    | Odrađeno     |
 | Implementacija chat funkcionalnosti                 | 18.1.2026 | L. Zadro, E. Zidar           | Odrađeno |
 | Uređivanje i ažuriranje profila korisnika           | 9.1.2026  | Frontend podtim (E. Zidar, J. Ramljak) | Odrađeno |
-| Implementacija mock sustava plaćanja                | 20.1.2026 | Nina Zamberlin                       | Odrađeno |
+| Implementacija sustava plaćanja                     | 20.1.2026 | Nina Zamberlin                       | Odrađeno |
 | Implementacija baze za spremanje slika              | 21.1.2026 | Luka Zadro                 | Odrađeno |
 | Arhitektura komponenata - dijagrami                  | 22.1.2026  | Jakov Ramljak    | Odrađeno     |
+| Implementacija pretraživanja šetnji po lokaciji                 |   |Frontend & Backend podtimovi                 | –            |
+| Implementacija uploadanja slika u chat                 |   | Frontend & Backend podtimovi                     | –            |
 | Testiranje finalne verzije aplikacije                 |   | Cijeli tim                        | –            |
 | Provjera finalne verzije projekta                     |  | Cijeli tim                        | –            |
 
