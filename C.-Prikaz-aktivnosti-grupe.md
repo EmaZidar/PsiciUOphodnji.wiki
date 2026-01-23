@@ -214,7 +214,7 @@ Ovdje se redovito bilježe sastanci i tjedni izvještaji aktivnosti. Cilj je pri
 | Dnevnik sastajanja                                   | 0        | 1          | 0            | 0        | 0        | 0        | 0         |
 | Zaključak i budući rad                               | 0        | 3          | 0            | 0        | 0        | 0        | 0         |
 | Popis literature                                     | 1        | 0          | 1            | 0        | 0        | 1        | 0         |
-| Izrada aplikacije                                    | 50       | 20         | 42           | 45       | 54       | 58       | 20        |
+| Izrada aplikacije                                    | 50       | 20         | 50           | 55       | 55       | 60       | 20        |
 | Izrada baze podataka                                 | 0        | 0          | 10           | 10       | 0        | 0        | 0         |
 | Spajanje s bazom podataka                            | 0        | 0          | 0            | 0        | 1        | 5        | 0         |
 | Dokumentiranje plana projekta i uključenosti         | 5        | 4          | 1            | 1        | 1        | 1        | 1         |
