@@ -16,4 +16,5 @@ books/SE
 10. Jest testovi, https://jestjs.io/docs/getting-started
 11. Jest testovi, https://www.geeksforgeeks.org/javascript/testing-with-jest/
 12. Jest testovi, https://www.testim.io/blog/jest-testing-a-helpful-introductory-tutorial/
+13. Supertest, https://www.npmjs.com/package/supertest
 
